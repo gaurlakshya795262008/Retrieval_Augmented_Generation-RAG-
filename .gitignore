@@ -1,0 +1,4 @@
+.env
+.venv
+ragEnvironment
+qdrant_storage/
