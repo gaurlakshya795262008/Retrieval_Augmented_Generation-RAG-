@@ -1,0 +1,7 @@
+Chapter 1: Foundations of Modern AI & Retrieval Systems
+
+Artificial intelligence systems have evolved from rule-based programs into statistical and deep learning models capable of handling unstructured text, code, and multimodal data. Modern Large Language Models (LLMs) excel at reasoning, summarization, and drafting responses, yet they still face practical limitations such as knowledge cutoffs, lack of access to private organizational data, and occasional hallucinations when guessing unfamiliar facts.
+
+Retrieval-Augmented Generation (RAG) addresses these challenges by connecting an LLM to an external knowledge base. Instead of relying solely on parameters learned during training, a RAG pipeline breaks documents into smaller chunks, converts those chunks into dense vector embeddings, and stores them in a vector database such as Qdrant alongside useful metadata like document source, user ID, and page or section numbers.
+
+When a user asks a question, the query is embedded into the same vector space and matched against stored chunks using similarity search. The most relevant passages are retrieved and injected into the prompt context so the model can generate accurate, traceable, and context-aware answers. In production systems, clean chunking strategies, metadata filtering, hybrid or semantic search, and proper evaluation are critical to keeping retrieval fast and reliable.
